@@ -1,0 +1,30 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local downloads and generated run output
+# The prebuilt demo ChromaDB under data/chroma_db/ is intentionally kept
+# in the repository package so the included two-paper demo can run immediately.
+data/pdfs/*.pdf
+!data/pdfs/.gitkeep
+*.log
+last_cmd_result.txt
+ResearchPilot_Report*.md
+
+# Streamlit local secrets
+.streamlit/secrets.toml

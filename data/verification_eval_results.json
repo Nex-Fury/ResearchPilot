@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "expected": "supported",
+        "predicted": "supported",
+        "correct": true
+    },
+    {
+        "id": 2,
+        "expected": "supported",
+        "predicted": "supported",
+        "correct": true
+    },
+    {
+        "id": 3,
+        "expected": "supported",
+        "predicted": "supported",
+        "correct": true
+    },
+    {
+        "id": 4,
+        "expected": "supported",
+        "predicted": "supported",
+        "correct": true
+    },
+    {
+        "id": 5,
+        "expected": "partially_supported",
+        "predicted": "partially_supported",
+        "correct": true
+    },
+    {
+        "id": 6,
+        "expected": "unsupported",
+        "predicted": "unsupported",
+        "correct": true
+    }
+]

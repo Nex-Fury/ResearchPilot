@@ -1,0 +1,45 @@
+
+[
+  {
+  "id": 1,
+  "claim": "Concept drift means that the underlying patterns and relationships in the data may change over time, which can lead to model deterioration or loss of accuracy.",
+  "evidence": "Concept drift means that the underlying patterns and relationships in the data may change over time, which can lead to model deterioration or loss of accuracy.",
+  "expected_status": "supported",
+  "page": "6"
+    },
+ {
+    "id": 2,
+    "claim": "Changing data sources affect timeliness, validity, accuracy, completeness, and consistency of official statistics.",
+    "evidence": "Changing data sources imply changes in timeliness, validity, accuracy, completeness, consistency and other quality metrics w.r.t. the produced official statistics.",
+    "expected_status": "supported",
+    "page": "6"
+},
+  {
+  "id": 3,
+  "claim": "If stakeholders perceive that machine learning is being used inappropriately or unethically, they may lose faith in the integrity and reliability of official statistics.",
+  "evidence": "If stakeholders perceive that machine learning is being used inappropriately or unethically, they may lose faith in the integrity and reliability of official statistics.",
+  "expected_status": "supported",
+  "page": "6"
+},
+  {
+    "id": 4,
+    "claim": "Relying on external data sources can create powerlessness and make data control important.",
+    "evidence": "With great amounts of external data comes great powerlessness. Therefore, it is crucial to prioritize the issue of data control when incorporating external sources into official statistics.",
+    "expected_status": "supported",
+    "page": "4"
+  },
+  {
+    "id": 5,
+    "claim": "Data source changes can introduce bias and necessarily cause a 35 percent reduction in model accuracy.",
+    "evidence": "Changing data sources have technical effects such as concept drift, bias, availability, validity, accuracy and completeness.",
+    "expected_status": "partially_supported",
+    "page": "1"
+  },
+  {
+    "id": 6,
+    "claim": "The paper proves that changing data sources always causes public trust to collapse.",
+    "evidence": "If stakeholders perceive that machine learning is being used inappropriately or unethically, they may lose faith in the integrity and reliability of official statistics.",
+    "expected_status": "unsupported",
+    "page": "6"
+  }
+]
